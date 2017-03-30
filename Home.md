@@ -1,5 +1,3 @@
-**CoreBluetooth Vocabulary:**
-
 **CBCentral **- The device that scans and listens for any peripheral device that is advertising information.
 
 **PCPeripheral **- The device that advertising information, often data it has gathered.
