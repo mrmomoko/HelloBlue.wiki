@@ -1,6 +1,6 @@
-**CBCentral **- The device that scans and listens for any peripheral device that is advertising information.
+**CBCentral** - The device that scans and listens for any peripheral device that is advertising information.
 
-**PCPeripheral **- The device that advertising information, often data it has gathered.
+**PCPeripheral** - The device that advertising information, often data it has gathered.
 
 **Advertising Packet** -  A relatively small bundle of data that may contain useful information about what a peripheral has to offer, such as the peripheral’s name and primary functionality
 
@@ -15,5 +15,3 @@
 **Assigned Service or Characteristics** - Describes services or characteristics which are reserved for specific behavior. Examples include; Device Information Service, Battery Service, or Cycling Power Characteristic [ https://www.bluetooth.com/specifications/gatt/characteristics]( https://www.bluetooth.com/specifications/gatt/characteristics)
 
 **HEX Value** - A numeric value written in base 16. It is comprised of the following characters: 1234567890abcdef
-
-Welcome to the HelloBlue wiki!
